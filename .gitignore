@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.local
+.claude/
+server/server_out.txt
+server/server_err.txt
